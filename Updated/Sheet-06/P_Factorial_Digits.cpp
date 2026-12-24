@@ -2,6 +2,15 @@
 #include <bits/stdc++.h>
 using namespace std;
 #define ll long long
+#define MOD 1000000007
+
+ll isFact(ll n){
+    ll fact=1;
+    for(int i=2; i<=n; i++){
+        fact=fact*i%MOD;
+    }
+    return fact;
+}
 
 void solve() {
     ll n; cin >> n;
