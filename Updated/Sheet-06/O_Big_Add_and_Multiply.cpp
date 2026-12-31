@@ -1,13 +1,15 @@
 // Author: Abu Bakar Istiak
 #include <bits/stdc++.h>
+#include <boost/multiprecision/cpp_int.hpp>
 using namespace std;
+using namespace boost::multiprecision;
 #define ll long long
 #define MOD 1000000007
 
 void solve() {
-    ll n; cin >> n;
-    ll add=n+9999;
-    ll mul=n*9999;
+    cpp_int n; cin >> n;
+    cpp_int add=n+9999;
+    cpp_int mul=n*9999;
     cout << add << endl << mul << endl;
 }
 
